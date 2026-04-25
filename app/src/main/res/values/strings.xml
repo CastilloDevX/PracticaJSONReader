@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pokédex</string>
+    <string name="pokemon_titulo">Pokédex</string>
+    <string name="pokemon_creador">Creador: Jose Manuel Castillo Queh - ITS 6A</string>
+    <string name="pokemon_cargando">Cargando Pokémon...</string>
+    <string name="pokemon_resumen">Pokémon cargados: %1$d</string>
+    <string name="pokemon_sprite_descripcion">sprite</string>
+</resources>
